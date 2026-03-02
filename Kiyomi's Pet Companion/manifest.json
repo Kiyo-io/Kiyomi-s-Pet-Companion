@@ -1,0 +1,10 @@
+{
+  "Name": "Kiyomi's Pet Companion",
+  "Author": "KiyomiKhaos",
+  "Version": "1.0.0",
+  "Description": "Allows your pet to follow you throughout Stardew Valley",
+  "UniqueID": "KiyomiKhaos.KiyomisPetCompanion",
+  "EntryDll": "Kiyomi's Pet Companion.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
